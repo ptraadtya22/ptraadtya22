@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello World! I'm Putra Aditya Aldi Pamungkas 👋
 
 <!--
 **ptraadtya22/ptraadtya22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🔭 I’m currently working on **@uniskabjm**
+- 🌱 I’m currently learning **React** Framework
+
+![aldi](https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eGc2b3g3M21hempjODlzOHZmdjY4NWpuNDBhbHk2bnpsdTVjZWRhdiZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/Zl7u48zLVFgLpRwq6f/giphy.gif)
