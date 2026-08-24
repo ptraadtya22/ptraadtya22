@@ -1,5 +1,7 @@
 ## Hello World! I'm Putra Aditya Aldi Pamungkas 👋
 
+![aldi](./img/image.png)
+
 <!--
 **ptraadtya22/ptraadtya22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
