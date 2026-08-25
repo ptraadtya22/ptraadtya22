@@ -1,6 +1,6 @@
-## Hello World! I'm Putra Aditya Aldi Pamungkas 👋
-
 ![aldi](./img/image.png)
+
+#### Hello! I'm Putra Aditya Aldi Pamungkas 👋
 
 <!--
 **ptraadtya22/ptraadtya22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -17,7 +17,21 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 🔭 I’m currently working on **@uniskabjm**
 - 🌱 I’m currently learning **React** Framework
+- 📫 How to reach me: **085821488669**
 
-![aldi](https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eGc2b3g3M21hempjODlzOHZmdjY4NWpuNDBhbHk2bnpsdTVjZWRhdiZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/Zl7u48zLVFgLpRwq6f/giphy.gif)
+##### other Tech Stacks
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,php,python,bootstrap,react)](https://skillicons.dev)
+
+##### core Tech Stacks
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,react,bootstrap)](https://skillicons.dev)
+
+##### Tools
+
+[![My Skills](https://skillicons.dev/icons?i=vscode,git,github)](https://skillicons.dev)
+
+##### Connect With Me
+
+![https://tiktok.com/@ptraadtya22](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white) ![https://instagram.com/@ptraadtya_12](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
